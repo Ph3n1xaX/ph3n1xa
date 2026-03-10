@@ -1,32 +1,40 @@
-# ph3n1xa
+# Ph3n1xa
 
-Cybersecurity student focusing on penetration testing.
+Cybersecurity student focused on penetration testing.
 
-## Skills
-
-Linux
-Networking
-Bash
-Python
-Web Security
-
-## Platforms
-
-Hack The Box
-TryHackMe
+Currently training through practical labs and certifications while documenting my learning journey.
 
 ## Current Training
 
 INE eJPT
-HTB Pentester Path
+Hack The Box Pentester Path
+HTB Labs
+TryHackMe
 
-## Labs & Writeups
+## Skills in Progress
 
-coming soon
+Linux
+Networking
+Enumeration
+Privilege Escalation
+Web Exploitation
 
 ## Tools
 
-Burp Suite
 Nmap
+Burp Suite
 Metasploit
 Wireshark
+Gobuster
+Netcat
+
+## Platforms
+
+Hack The Box
+HTB Labs
+TryHackMe
+INE Labs
+
+## Goal
+
+Develop strong practical skills in penetration testing and bug bounty.
